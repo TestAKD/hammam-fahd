@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hammam Fahd</title>
+<meta name="claude:search" content="Site vitrine bilingue français et arabe pour un hammam turc avec un salon de coiffure pour femme et homme, avec la photo de la façade. On y découvre les soins du hammam et les prestations de coiffure, puis on réserve un rendez-vous coiffure en choisissant la prestation, le jour et l'heure. Un espace gérante affiche le planning des rendez-vous. Style noir, blanc et or, comme l'enseigne.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23111%22/%3E%3Cpath d=%22M14 38h36a18 12 0 0 1-36 0z%22 fill=%22%23d4af5a%22/%3E%3Cpath d=%22M26 14c-4 5 4 8 0 14M34 12c-4 5 4 9 0 16M42 14c-4 5 4 8 0 14%22 stroke=%22%23d4af5a%22 stroke-width=%223%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Outfit:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0d0d);--ink:light-dark(#141414,#f2efe8);--soft:light-dark(#5b5750,#b3ada2);--teal:#111111;--deep:light-dark(#151515,#080808);--tile:#a8822f;--gold:#d4af5a;--card:light-dark(#fff,#181818);--line:light-dark(#e6e1d6,#2c2a26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+[dir=rtl] body{font-family:"Noto Kufi Arabic",Outfit,sans-serif;line-height:1.8}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:500;line-height:1.1;margin:0}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{font-family:"Noto Kufi Arabic",sans-serif;font-weight:700;line-height:1.35}
+h2{font-size:clamp(32px,4.5vw,46px)}
+.band{padding-block:clamp(40px,6vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;border:0;background:var(--gold);color:#1d1606;font:600 16px/1 Outfit,"Noto Kufi Arabic",sans-serif;text-decoration:none;cursor:pointer}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--teal);color:#fff;padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+nav .logo{font-family:Cinzel,serif;font-weight:700;font-size:21px;color:var(--gold);text-decoration:none;margin-inline-end:auto}
+[dir=rtl] nav .logo{color:var(--gold);font-family:"Noto Kufi Arabic",sans-serif;font-weight:700;font-size:19px}
+nav .links{display:flex;gap:18px}
+nav .links a{color:#d9d3c6;text-decoration:none;font-size:15px}
+nav .links a:hover{color:#fff}
+#lang{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #ffffff66;background:transparent;color:#fff;font:600 15px "Noto Kufi Arabic",Outfit,sans-serif;cursor:pointer}
+@media(max-width:700px){nav .links{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top" data-t="brand">Hammam Fahd</a>
+  <div class="links"><a href="#hammam" data-t="navHam">Hammam</a><a href="#coiffure" data-t="navCoif">Coiffure</a><a href="#reserver" data-t="navRes">Réserver</a><a href="#contact" data-t="navCon">Contact</a></div>
+  <button id="lang" type="button" aria-label="Changer de langue">عربي</button>
+</div></nav>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero .txt{padding-bottom:clamp(32px,5vw,72px)}
+.hero h1{font-size:clamp(38px,5.4vw,58px)}
+.hero p{color:#d9d3c6;font-size:18px;max-width:34em;margin:18px 0 28px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hero .ghost{background:transparent;color:#fff;border:1px solid #ffffff70}
+.hero .facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;color:#d9d3c6;font-size:15px}
+.hero .facts b{display:block;color:var(--gold);font-size:22px;font-weight:600}
+.hero figure{margin:0 0 clamp(24px,4vw,56px)}.hero img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:18px;border:1px solid #d4af5a55}.hero figcaption{font-size:13px;color:#b3ada2;margin-top:8px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:8px}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div class="txt">
+    <h1 data-t="heroT">Hammam Fahd et Maison Guépard</h1>
+    <p data-t="heroP">Hammam turc et salon de coiffure à Almaz, avec un espace pour les femmes et un espace pour les hommes. Passez au hammam, puis chez le coiffeur, sans changer d'adresse.</p>
+    <div class="row"><a class="btn" href="#reserver" data-t="heroCta">Réserver la coiffure</a><a class="btn ghost" href="#hammam" data-t="heroCta2">Voir les soins du hammam</a></div>
+    <div class="facts">
+      <div><b data-t="f1a">Hammam turc</b><span data-t="f1b">vapeur et gommage</span></div>
+      <div><b data-t="f2a">Salon</b><span data-t="f2b">coupe, couleur, soins</span></div>
+      <div><b data-t="f3a">Femme et homme</b><span data-t="f3b">deux espaces</span></div>
+    </div>
+  </div>
+  <figure><img src="facade.jpg" alt="Façade du Hammam Fahd et de la Maison Guépard" width="1600" height="1200"><figcaption data-t="cap">La façade, avec l'entrée du hammam et du salon</figcaption></figure>
+</div></header>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:28px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.svc h3{font-size:22px}
+.svc p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.svc .price{display:flex;justify-content:space-between;align-items:baseline;margin-top:10px;padding-top:12px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+.svc .price b{font-size:22px;color:var(--ink);font-weight:600}
+.lead{max-width:40em;color:var(--soft);font-size:17px;margin:14px 0 0}
+.ham-cta{margin-top:24px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+</style>
+<section class="band" id="hammam"><div class="wrap">
+  <h2 data-t="hamT">Le hammam turc</h2>
+  <p class="lead" data-t="hamP">Un vrai bain de vapeur dans une salle de marbre chauffée, pour les femmes et pour les hommes. Le rituel se fait sur place, avec ou sans rendez-vous selon l'affluence.</p>
+  <div class="svc" id="hamList"></div>
+  <div class="ham-cta"><a class="btn" id="hamWa" href="#contact" data-t="hamCta">Réserver le hammam sur WhatsApp</a><span class="note" data-t="hamNote">Prix en dirhams, par personne.</span></div>
+</div></section>
+
+<section class="band" id="coiffure" style="background:light-dark(#f5f1e8,#141414)"><div class="wrap">
+  <h2 data-t="coifT">Maison Guépard, le salon</h2>
+  <p class="lead" data-t="coifP">Coiffure côté femmes, barbier côté hommes. Les durées sont données à titre indicatif.</p>
+  <h3 style="font-size:24px;margin-top:28px" data-t="gF">Espace femme</h3><div class="svc" id="coifList"></div><h3 style="font-size:24px;margin-top:36px" data-t="gH">Espace homme</h3><div class="svc" id="coifListH"></div><p class="note" style="margin-top:16px" data-t="coifNote">Tarifs communiqués au salon selon la longueur et le travail demandé.</p>
+</div></section>
+
+<style>
+#reserver{background:var(--deep);color:#fff}
+#reserver .lead{color:#d9d3c6}
+.book{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;margin-top:28px}
+@media(max-width:860px){.book{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--card);color:var(--ink);border-radius:20px;padding:clamp(18px,3vw,28px)}
+.step{font-weight:600;font-size:15px;margin:0 0 10px;color:var(--soft)}
+.step b{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--tile);color:#fff;margin-inline-end:8px;font-size:14px}
+.blk{margin-bottom:24px}
+select,input,textarea{width:100%;min-height:48px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:16px Outfit,"Noto Kufi Arabic",sans-serif}
+textarea{min-height:80px;resize:vertical}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.days button{flex:none;scroll-snap-align:start;width:68px;min-height:72px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:14px/1.2 Outfit,"Noto Kufi Arabic",sans-serif;cursor:pointer}
+.days button b{display:block;font-size:22px;font-weight:600;margin:2px 0}
+.days button[aria-pressed=true]{background:var(--tile);border-color:var(--tile);color:#fff}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:8px}
+.slots button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Outfit,"Noto Kufi Arabic",sans-serif;cursor:pointer}
+.slots button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1d1606}
+.slots button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}}
+
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}.seg button{min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Outfit,"Noto Kufi Arabic",sans-serif;cursor:pointer}.seg button[aria-pressed=true]{background:#111;color:var(--gold);border-color:#111}
+label{display:block;font-size:14px;color:var(--soft);margin:0 0 4px}
+.sum{display:flex;flex-direction:column;gap:14px}
+.sum dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font-size:16px}
+.sum dt{color:var(--soft)}.sum dd{margin:0;font-weight:600;text-align:end}
+.sum .total{font-size:28px;color:var(--ink)}
+#msg{border-radius:12px;padding:12px 14px;font-size:15px;display:none}
+#msg.ok{display:block;background:#f3ead2;color:#3d2e08}
+#msg.err{display:block;background:#fbe4dc;color:#6b1d08}
+#send{width:100%}
+#send:disabled{opacity:.5;cursor:wait}
+</style>
+<section class="band" id="reserver"><div class="wrap">
+  <h2 data-t="resT">Réserver un rendez-vous coiffure</h2>
+  <p class="lead" data-t="resP">Choisissez votre espace, la prestation et l'heure qui vous arrange. On vous rappelle si besoin pour confirmer.</p>
+  <form class="book" id="form" novalidate>
+    <div class="panel">
+      <div class="blk"><p class="step"><b>1</b><span data-t="s1">Prestation</span></p><div class="seg" id="gen"><button type="button" data-g="f" aria-pressed="true" data-t="gF">Espace femme</button><button type="button" data-g="h" aria-pressed="false" data-t="gH">Espace homme</button></div><select id="svc" aria-label="Prestation"></select></div>
+      <div class="blk"><p class="step"><b>2</b><span data-t="s2">Jour</span></p><div class="days" id="days"></div></div>
+      <div class="blk"><p class="step"><b>3</b><span data-t="s3">Heure</span></p><div class="slots" id="slots"></div><p class="note" id="slotNote"></p></div>
+      <div class="blk" style="margin:0"><p class="step"><b>4</b><span data-t="s4">Vos coordonnées</span></p>
+        <div class="two"><div><label for="nom" data-t="lNom">Prénom et nom</label><input id="nom" autocomplete="name" required></div><div><label for="tel" data-t="lTel">Téléphone</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 00 00 00 00" required></div></div>
+        <div style="margin-top:10px"><label for="msgTxt" data-t="lNote">Remarque (facultatif)</label><textarea id="msgTxt"></textarea></div>
+      </div>
+    </div>
+    <div class="panel sum">
+      <h3 style="font-size:24px" data-t="sumT">Votre rendez-vous</h3>
+      <dl><dt data-t="esp">Espace</dt><dd id="sGen">—</dd><dt data-t="s1">Prestation</dt><dd id="sSvc">—</dd><dt data-t="dur">Durée</dt><dd id="sDur">—</dd><dt data-t="s2">Jour</dt><dd id="sDay">—</dd><dt data-t="s3">Heure</dt><dd id="sTime">—</dd><dt data-t="prix">Prix indicatif</dt><dd class="total" id="sPrix">—</dd></dl>
+      <div id="msg" role="status"></div>
+      <button class="btn" id="send" type="submit" data-t="send">Confirmer la réservation</button>
+      <p class="note" data-t="payNote">Paiement au salon. Pour annuler, appelez ou écrivez au salon.</p>
+    </div>
+  </form>
+</div></section>
+
+<style>
+#planning{display:none}
+#planning.on{display:block}
+.plan-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.pday{margin-top:24px}
+.pday h3{font-size:22px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
+.prow{display:grid;grid-template-columns:90px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.prow .t{font:600 20px Outfit,sans-serif}
+.prow .who{font-weight:600}
+.prow .det{color:var(--soft);font-size:15px}
+.prow .det a{color:var(--tile)}
+.prow button{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:15px Outfit,"Noto Kufi Arabic",sans-serif;cursor:pointer}
+.prow button.arm{background:#b8321a;border-color:#b8321a;color:#fff}
+.empty{padding:40px 20px;text-align:center;color:var(--soft);border:1px dashed var(--line);border-radius:16px;margin-top:24px}
+@media(max-width:520px){.prow{grid-template-columns:70px minmax(0,1fr)}.prow button{grid-column:2;justify-self:start}}
+</style>
+<section class="band" id="planning"><div class="wrap">
+  <div class="plan-head"><h2 data-t="planT">Planning de la gérante</h2><span class="note" id="planCount"></span></div>
+  <div id="planList"><div class="empty" data-t="loading">Chargement du planning…</div></div>
+</div></section>
+
+<style>
+#contact .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;margin-top:24px}
+#contact h3{font-size:20px;margin-bottom:6px}
+#contact p{margin:0;color:var(--soft)}
+#contact a{color:var(--tile)}
+footer{background:var(--teal);color:#d9d3c6;padding:24px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#fff}
+</style>
+<section class="band" id="contact"><div class="wrap">
+  <h2 data-t="conT">Nous trouver</h2>
+  <div class="grid">
+    <div><h3 data-t="adr">Adresse</h3><p data-t="adrV">Almaz. Touchez le bouton pour ouvrir l'emplacement exact.</p><p style="margin-top:12px"><a class="btn" href="https://maps.app.goo.gl/16EN2HWUgW1decHF8" data-t="itin">Itinéraire Google Maps</a></p></div>
+    
+    <div><h3 data-t="telT">Téléphone et WhatsApp</h3><p><a id="waLink" href="https://wa.me/212684000111">06 84 00 01 11</a></p></div>
+  </div>
+  
+</div></section>
+
+<footer><div class="wrap"><span data-t="foot">© 2026 Hammam Fahd · Maison Guépard</span><a href="#planning" data-t="owner">Espace gérante</a></div></footer>
+
+<script>
+{
+const WA='212684000111';
+const OPEN=10*60, CLOSE=20*60, STEP=30, DAYS=14;
+const HAM=[
+ {fr:'Hammam complet adulte',ar:'حمام كامل للكبار',dfr:'Gommage et savonnage.',dar:'تكسال وتصابين.',p:120},
+ {fr:'Hammam complet enfant',ar:'حمام كامل للأطفال',dfr:'Gommage et savonnage, adapté aux enfants.',dar:'تكسال وتصابين، مناسب للأطفال.',p:60},
+ {fr:'Hammam royal',ar:'الحمام الملكي',dfr:'Gommage, savonnage et ghassoul à l\'eau de rose ou au miel pur.',dar:'تكسال وتصابين وغاسول بماء الورد أو بالعسل الحر.',p:150},
+ {fr:'Hammam éclat royal',ar:'حمام الإشراقة الملكية',dfr:'Gommage à l\'orange ou au thé vert, ghassoul au miel pur ou à l\'eau de rose, et savonnage.',dar:'تكسال بالبرتقال أو بالشاي الأخضر، غاسول بالعسل الحر أو بماء الورد، وتصابين.',p:200}];
+const SVC=[
+ {id:'h_coupe',g:'h',fr:'Coupe homme',ar:'حلاقة رجالية',dfr:'Coupe aux ciseaux ou à la tondeuse, finitions.',dar:'قص بالمقص أو بالآلة مع اللمسات الأخيرة.',d:30,p:null},
+ {id:'h_barbe',g:'h',fr:'Taille de barbe',ar:'تشذيب اللحية',dfr:'Contours nets, serviette chaude et huile.',dar:'تحديد دقيق، منشفة ساخنة وزيت.',d:30,p:null},
+ {id:'h_combo',g:'h',fr:'Coupe et barbe',ar:'حلاقة ولحية',dfr:'La formule complète, idéale après le hammam.',dar:'الباقة الكاملة، مثالية بعد الحمام.',d:60,p:null},
+ {id:'h_soin',g:'h',fr:'Soin visage homme',ar:'علاج الوجه للرجال',dfr:'Nettoyage, gommage et masque.',dar:'تنظيف، تقشير وماسك.',d:30,p:null},
+ {id:'brushing',g:'f',fr:'Brushing',ar:'براشينغ',dfr:'Lavage et mise en forme lisse ou wavy.',dar:'غسل وتصفيف أملس أو مموج.',d:30,p:null},
+ {id:'coupe',g:'f',fr:'Coupe et brushing',ar:'قص وبراشينغ',dfr:'Conseil, coupe sur mesure et brushing.',dar:'استشارة، قص حسب الطلب وبراشينغ.',d:60,p:null},
+ {id:'soin',g:'f',fr:'Soin capillaire',ar:'علاج الشعر',dfr:'Masque nourrissant à l\'argan, idéal après le hammam.',dar:'ماسك مغذي بالأركان، مثالي بعد الحمام.',d:30,p:null},
+ {id:'couleur',g:'f',fr:'Coloration',ar:'صباغة',dfr:'Couleur racines ou complète, brushing inclus.',dar:'صباغة الجذور أو كاملة مع البراشينغ.',d:90,p:null},
+ {id:'meches',g:'f',fr:'Mèches ou balayage',ar:'ميش أو بالاياج',dfr:'Éclaircissement naturel, patine et brushing.',dar:'تفتيح طبيعي وتلوين وبراشينغ.',d:120,p:null},
+ {id:'keratine',g:'f',fr:'Lissage kératine',ar:'تمليس بالكيراتين',dfr:'Cheveux lisses et disciplinés pendant plusieurs semaines.',dar:'شعر أملس ومنضبط لعدة أسابيع.',d:150,p:null},
+ {id:'fete',g:'f',fr:'Coiffure de fête',ar:'تسريحة المناسبات',dfr:'Chignon ou coiffure pour mariage et soirée.',dar:'شنيون أو تسريحة للأعراس والسهرات.',d:60,p:null}];
+const T={
+ fr:{},
+ ar:{brand:'حمام فهد',hamNote:'الأسعار بالدرهم، للشخص الواحد.',hamListT:'بطاقة العلاجات',foot:'© 2026 حمام فهد · ميزون غيبار',cap:'الواجهة، مع مدخل الحمام والصالون',gF:'فضاء النساء',gH:'فضاء الرجال',esp:'الفضاء',itin:'الاتجاهات على خرائط جوجل',navHam:'الحمام',navCoif:'الحلاقة',navRes:'احجز',navCon:'اتصل بنا',heroT:'حمام فهد وميزون غيبار',heroP:'حمام تركي وصالون حلاقة في الماس، بفضاء للنساء وفضاء للرجال. الحمام ثم الحلاقة، في نفس المكان.',coifNote:'الأسعار تُحدد في الصالون حسب طول الشعر ونوع الخدمة.',heroCta:'احجز موعد الحلاقة',heroCta2:'اكتشف طقوس الحمام',f1a:'حمام تركي',f1b:'بخار وتكسال',f2a:'صالون',f2b:'قص، صباغة، علاجات',f3a:'نساء ورجال',f3b:'فضاءان',hamT:'الحمام التركي',hamP:'حمام بخار حقيقي في قاعة رخامية دافئة، للنساء وللرجال. الطقس يتم في عين المكان، بموعد أو بدونه حسب الإقبال.',hamCta:'احجز الحمام عبر واتساب',sample:'أسعار وخدمات على سبيل المثال، تُستبدل بأسعار الصالون.',coifT:'ميزون غيبار، الصالون',coifP:'حلاقة للنساء وحلاق للرجال. المدة تقريبية.',resT:'احجز موعد الحلاقة',resP:'اختر الفضاء والخدمة والساعة المناسبة لك. نتصل بك عند الحاجة للتأكيد.',s1:'الخدمة',s2:'اليوم',s3:'الساعة',s4:'معلوماتك',lNom:'الاسم الكامل',lTel:'الهاتف',lNote:'ملاحظة (اختياري)',sumT:'موعدك',dur:'المدة',prix:'السعر التقريبي',send:'تأكيد الحجز',payNote:'الأداء في الصالون. للإلغاء، اتصل أو راسل الصالون.',planT:'جدول المسيّرة',loading:'جاري تحميل الجدول…',conT:'أين نحن',adr:'العنوان',adrV:'الماس. اضغط على الزر لفتح الموقع بالضبط.',hor:'أوقات العمل',horV:'كل يوم، من 10 صباحاً إلى 8 مساءً',telT:'الهاتف وواتساب',sample2:'الأوقات والرقم على سبيل المثال، تُستبدل بمعلومات الصالون.',owner:'فضاء المسيّرة'}};
+const M={
+ fr:{dh:'DH',ask:'Sur demande',min:'min',full:'Complet ce jour-là. Choisissez un autre jour.',pick:'Choisissez d\'abord une heure.',name:'Indiquez votre nom.',phone:'Indiquez un numéro de téléphone valide.',taken:'Ce créneau vient d\'être pris. Choisissez une autre heure.',ok:'Merci ! Votre rendez-vous est enregistré. Le salon vous contactera si besoin.',wa:'Votre demande s\'ouvre dans WhatsApp : envoyez le message pour confirmer.',sending:'Envoi…',fail:'La réservation n\'a pas pu être enregistrée. Écrivez-nous sur WhatsApp.',offline:'Les créneaux s\'affichent quand le planning est accessible. Vous pouvez aussi réserver par WhatsApp.',free:'Les heures barrées sont déjà prises.',none:'Aucun rendez-vous à venir pour le moment.',denied:'Seule la gérante du salon peut voir le planning.',cancel:'Annuler',sure:'Confirmer l\'annulation',count:n=>n+' rendez-vous à venir',hello:'Bonjour, je souhaite réserver',hamMsg:'Bonjour, je souhaite réserver le hammam.',on:'le',at:'à'},
+ ar:{dh:'درهم',ask:'السعر عند الطلب',min:'دقيقة',full:'لا توجد مواعيد متاحة هذا اليوم. اختر يوماً آخر.',pick:'اختر الساعة أولاً.',name:'اكتب اسمك.',phone:'اكتب رقم هاتف صحيح.',taken:'هذا الموعد حُجز للتو. اختر ساعة أخرى.',ok:'شكراً! تم تسجيل موعدك. سيتصل بك الصالون عند الحاجة.',wa:'يُفتح طلبك في واتساب: أرسل الرسالة للتأكيد.',sending:'جاري الإرسال…',fail:'تعذر تسجيل الحجز. راسلنا عبر واتساب.',offline:'تظهر المواعيد عند توفر الجدول. يمكنك أيضاً الحجز عبر واتساب.',free:'الساعات المشطوبة محجوزة.',none:'لا توجد مواعيد قادمة حالياً.',denied:'جدول المواعيد خاص بمسيّرة الصالون.',cancel:'إلغاء',sure:'تأكيد الإلغاء',count:n=>n+' موعد قادم',hello:'السلام عليكم، أريد حجز',hamMsg:'السلام عليكم، أريد حجز الحمام.',on:'يوم',at:'على الساعة'}};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='fr';
+try{L=localStorage.getItem('lang')||'fr'}catch(e){}
+document.querySelectorAll('[data-t]').forEach(e=>{T.fr[e.dataset.t]=e.innerHTML});
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const hm=m=>pad(Math.floor(m/60))+':'+pad(m%60);
+const toMin=s=>{const[a,b]=s.split(':');return a*60+ +b};
+const fmtDay=(s,opt)=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString(L==='ar'?'ar-MA':'fr-FR',opt)};
+const days=[];{const t=new Date();for(let i=0;i<DAYS;i++){const d=new Date(t.getFullYear(),t.getMonth(),t.getDate()+i);days.push(ymd(d))}}
+
+let sel={g:'f',svc:'brushing',day:days[0],time:null};
+let taken=new Set(), db=null, uid=null, dbReady=false, rdvRows=[];
+const svcOf=id=>SVC.find(s=>s.id===id)||SVC.find(s=>s.g===sel.g);
+
+function card(x){return `<article><h3>${esc(x[L])}</h3><p>${esc(L==='ar'?x.dar:x.dfr)}</p><div class="price"><span>${x.d?x.d+' '+M[L].min:''}</span><b>${x.p!=null?x.p+' '+M[L].dh:esc(M[L].ask)}</b></div></article>`}
+
+function lang(){
+  document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';
+  document.querySelectorAll('[data-t]').forEach(e=>{const v=T[L][e.dataset.t]??T.fr[e.dataset.t];if(v!=null)e.innerHTML=v});
+  $('lang').textContent=L==='ar'?'Français':'عربي';
+  $('hamList').innerHTML=HAM.map(card).join('');
+  $('coifList').innerHTML=SVC.filter(x=>x.g==='f').map(card).join('');$('coifListH').innerHTML=SVC.filter(x=>x.g==='h').map(card).join('');document.querySelectorAll('#gen button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===sel.g));
+  const v=sel.svc;
+  $('svc').innerHTML=SVC.filter(s=>s.g===sel.g).map(s=>`<option value="${s.id}">${esc(s[L])} · ${s.d} ${M[L].min}</option>`).join('');
+  $('svc').value=v;
+  $('hamWa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(M[L].hamMsg);
+  $('waLink').href='https://wa.me/'+WA;
+  renderDays();renderSlots();renderPlan();
+}
+$('lang').addEventListener('click',()=>{L=L==='fr'?'ar':'fr';try{localStorage.setItem('lang',L)}catch(e){}lang()});
+
+function renderDays(){
+  $('days').innerHTML=days.map(d=>`<button type="button" data-d="${d}" aria-pressed="${d===sel.day}">${esc(fmtDay(d,{weekday:'short'}))}<b>${Number(d.slice(8))}</b>${esc(fmtDay(d,{month:'short'}))}</button>`).join('');
+}
+$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel.day=b.dataset.d;sel.time=null;renderDays();renderSlots()});
+
+function need(start,dur){const r=[];for(let m=start;m<start+dur;m+=STEP)r.push(sel.g+'_'+sel.day+'_'+hm(m).replace(':',''));return r}
+function renderSlots(){
+  const s=svcOf(sel.svc), now=new Date(), today=ymd(now), nowMin=now.getHours()*60+now.getMinutes();
+  let html='',free=0;
+  for(let m=OPEN;m+s.d<=CLOSE;m+=STEP){
+    const past=sel.day===today&&m<=nowMin+30;
+    const busy=need(m,s.d).some(k=>taken.has(k));
+    const off=past||busy; if(!off)free++;
+    if(off&&sel.time===hm(m))sel.time=null;
+    html+=`<button type="button" data-t2="${hm(m)}" aria-pressed="${sel.time===hm(m)}" ${off?'disabled':''}>${hm(m)}</button>`;
+  }
+  $('slots').innerHTML=html;
+  $('slotNote').textContent=!free?M[L].full:(dbReady?M[L].free:M[L].offline);
+  summary();
+}
+$('slots').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;sel.time=b.dataset.t2;renderSlots()});
+$('svc').addEventListener('change',e=>{sel.svc=e.target.value;renderSlots()});
+$('gen').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.g===sel.g)return;sel.g=b.dataset.g;sel.svc=SVC.find(s=>s.g===sel.g).id;sel.time=null;lang()});
+
+function summary(){
+  const s=svcOf(sel.svc);
+  $('sGen').textContent=T[L][sel.g==='f'?'gF':'gH']??T.fr[sel.g==='f'?'gF':'gH'];$('sSvc').textContent=s[L];$('sDur').textContent=s.d+' '+M[L].min;
+  $('sDay').textContent=fmtDay(sel.day,{weekday:'long',day:'numeric',month:'long'});
+  $('sTime').textContent=sel.time||'—';$('sPrix').textContent=s.p!=null?s.p+' '+M[L].dh:M[L].ask;
+}
+function say(cls,txt){const m=$('msg');m.className=cls;m.textContent=txt}
+
+$('form').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const s=svcOf(sel.svc), nom=$('nom').value.trim(), tel=$('tel').value.replace(/[^\d+]/g,''), note=$('msgTxt').value.trim();
+  if(!sel.time)return say('err',M[L].pick);
+  if(nom.length<2)return say('err',M[L].name);
+  if(tel.replace(/\D/g,'').length<9)return say('err',M[L].phone);
+  const waText=`${M[L].hello} : ${s[L]}, ${M[L].on} ${fmtDay(sel.day,{weekday:'long',day:'numeric',month:'long'})} ${M[L].at} ${sel.time}. ${nom}, ${tel}${note?'. '+note:''}`;
+  const waUrl='https://wa.me/'+WA+'?text='+encodeURIComponent(waText);
+  const fallback=msg=>{say('err',msg);const a=document.createElement('a');a.href=waUrl;a.className='btn';a.style.marginTop='10px';a.textContent='WhatsApp';$('msg').appendChild(document.createElement('br'));$('msg').appendChild(a)};
+  if(!db){say('ok',M[L].wa);const a=document.createElement('a');a.href=waUrl;a.className='btn';a.style.marginTop='10px';a.textContent='WhatsApp';$('msg').appendChild(document.createElement('br'));$('msg').appendChild(a);return}
+  const btn=$('send');btn.disabled=true;const old=btn.textContent;btn.textContent=M[L].sending;
+  try{
+    const keys=need(toMin(sel.time),s.d);
+    for(const k of keys){const snap=await db.doc('creneaux/'+k).get();if(snap.exists){taken.add(k);renderSlots();throw new Error('taken')}}
+    const rid=sel.g+'_'+sel.day+'_'+sel.time.replace(':','')+'_'+Math.random().toString(36).slice(2,8);
+    for(const k of keys)await db.doc('creneaux/'+k).set({date:sel.day,rdv:rid});
+    if(!uid)throw new Error('nouser');
+    const ref=db.doc('rdv/'+uid), cur=await ref.get(), liste=cur.exists?[...(cur.data().liste||[])]:[];
+    liste.push({rid,espace:sel.g==='f'?'femme':'homme',date:sel.day,heure:sel.time,service:s.fr,duree:s.d,prix:s.p,nom,tel,note,creneaux:keys,langue:L,cree:new Date().toISOString()});
+    await ref.set({liste});
+    keys.forEach(k=>taken.add(k));
+    say('ok',M[L].ok);
+    sel.time=null;$('nom').value='';$('tel').value='';$('msgTxt').value='';renderSlots();
+  }catch(err){
+    if(err.message==='taken')say('err',M[L].taken);else fallback(M[L].fail);
+  }finally{btn.disabled=false;btn.textContent=old}
+});
+
+/* Planning */
+function renderPlan(){
+  const box=$('planList');if(!box)return;
+  if(rdvRows==='denied'){box.innerHTML=`<div class="empty">${esc(M[L].denied)}</div>`;$('planCount').textContent='';return}
+  if(rdvRows==='wait')return;
+  const today=ymd(new Date());
+  const rows=rdvRows.filter(r=>r.date>=today).sort((a,b)=>(a.date+a.heure).localeCompare(b.date+b.heure));
+  $('planCount').textContent=M[L].count(rows.length);
+  if(!rows.length){box.innerHTML=`<div class="empty">${esc(M[L].none)}</div>`;return}
+  const by={};rows.forEach(r=>(by[r.date]=by[r.date]||[]).push(r));
+  box.innerHTML=Object.keys(by).map(d=>`<div class="pday"><h3>${esc(fmtDay(d,{weekday:'long',day:'numeric',month:'long'}))}</h3>${by[d].map(r=>{const sv=SVC.find(x=>x.fr===r.service);return `<div class="prow"><span class="t">${esc(r.heure)}</span><div><div class="who">${esc(r.nom)}</div><div class="det">${esc(r.espace==='homme'?(T[L].gH??T.fr.gH):(T[L].gF??T.fr.gF))} · ${esc(sv?sv[L]:r.service)} · ${esc(r.duree)} ${M[L].min} · <a href="tel:${esc(r.tel)}">${esc(r.tel)}</a>${r.note?' · '+esc(r.note):''}</div></div><button type="button" data-id="${esc(r.id)}">${esc(M[L].cancel)}</button></div>`}).join('')}</div>`).join('');
+}
+$('planList').addEventListener('click',async e=>{
+  const b=e.target.closest('button[data-id]');if(!b||!db)return;
+  if(!b.classList.contains('arm')){b.classList.add('arm');b.textContent=M[L].sure;setTimeout(()=>{if(b.isConnected){b.classList.remove('arm');b.textContent=M[L].cancel}},4000);return}
+  const r=rdvRows.find(x=>x.id===b.dataset.id);if(!r)return;b.disabled=true;
+  try{for(const k of (r.creneaux||[]))await db.doc('creneaux/'+k).delete();const ref=db.doc('rdv/'+r.doc),cur=await ref.get();if(cur.exists)await ref.set({liste:(cur.data().liste||[]).filter(x=>x.rid!==r.id)})}catch(err){b.disabled=false}
+});
+
+let planSub=false;
+function showPlan(){
+  const on=location.hash==='#planning';$('planning').classList.toggle('on',on);
+  if(on&&db&&!planSub){planSub=true;rdvRows='wait';
+    const t=setTimeout(()=>{if(rdvRows==='wait'){rdvRows='denied';renderPlan()}},10000);
+    db.collection('rdv').onSnapshot(snap=>{clearTimeout(t);rdvRows=snap.docs.flatMap(d=>(d.data().liste||[]).map(b=>({...b,id:b.rid,doc:d.id})));renderPlan()},()=>{clearTimeout(t);rdvRows='denied';renderPlan()});
+  }
+  if(on&&!db&&dbReady===false){$('planList').innerHTML=`<div class="empty">${esc(M[L].denied)}</div>`}
+}
+addEventListener('hashchange',showPlan);
+
+lang();showPlan();
+window.claude?.use?.('user').then(async u=>{try{uid=u?await u.id():null}catch(e){}}).catch(()=>{});
+window.claude?.use?.('db').then(d=>{
+  db=d;if(!d){showPlan();return}
+  d.collection('creneaux').onSnapshot(snap=>{dbReady=true;taken=new Set(snap.docs.map(x=>x.id));renderSlots()},()=>{dbReady=false;renderSlots()});
+  showPlan();
+}).catch(()=>{});
+setInterval(renderSlots,5*60*1000);
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
